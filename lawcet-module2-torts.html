@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TG LAWCET 2026 — Module 2: Law of Torts</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b10;--surface:#111118;--card:#16161f;--card2:#1a1a26;--border:#252535;--gold:#d4a547;--gold-light:#f0c96a;--red:#e05252;--green:#4ecb71;--blue:#5b9cf6;--purple:#a78bfa;--orange:#f5894e;--text:#e8e8f0;--muted:#8888a0;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:15px;}
+::-webkit-scrollbar{width:5px;}::-webkit-scrollbar-track{background:var(--bg);}::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px;}
+.hero{background:linear-gradient(135deg,#0b0b10 0%,#101828 50%,#0b0b10 100%);border-bottom:1px solid var(--border);padding:44px 24px 32px;text-align:center;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:-40%;left:50%;transform:translateX(-50%);width:700px;height:700px;background:radial-gradient(circle,rgba(91,156,246,0.08) 0%,transparent 70%);pointer-events:none;}
+.badge{display:inline-block;background:rgba(91,156,246,0.1);border:1px solid rgba(91,156,246,0.3);color:var(--blue);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:16px;}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(26px,5vw,50px);font-weight:900;color:#fff;line-height:1.1;margin-bottom:10px;}
+.hero h1 span{color:var(--blue);}
+.hero p{color:var(--muted);font-size:14px;max-width:580px;margin:0 auto 20px;}
+.nav-links{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;}
+.nav-links a{color:var(--gold);text-decoration:none;font-size:11px;background:rgba(212,165,71,0.09);border:1px solid rgba(212,165,71,0.22);padding:5px 11px;border-radius:20px;transition:all .2s;font-weight:600;}
+.nav-links a:hover{background:rgba(212,165,71,0.2);}
+.tabs-wrap{position:sticky;top:0;z-index:100;background:rgba(11,11,16,0.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);}
+.tabs{display:flex;overflow-x:auto;scrollbar-width:none;max-width:1100px;margin:0 auto;padding:0 10px;}
+.tabs::-webkit-scrollbar{display:none;}
+.tab{flex-shrink:0;background:none;border:none;color:var(--muted);padding:12px 15px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;cursor:pointer;border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap;}
+.tab:hover,.tab.active{color:var(--gold);border-bottom-color:var(--gold);}
+.container{max-width:980px;margin:0 auto;padding:32px 18px 60px;}
+.panel{display:none;}.panel.active{display:block;}
+.section-hd{display:flex;align-items:center;gap:12px;margin-bottom:24px;padding-bottom:12px;border-bottom:1px solid var(--border);}
+.section-num{background:var(--blue);color:#fff;font-family:'DM Mono',monospace;font-size:11px;font-weight:700;padding:3px 9px;border-radius:4px;flex-shrink:0;}
+.section-hd h2{font-family:'Playfair Display',serif;font-size:22px;color:#fff;}
+.topic-title{font-family:'Playfair Display',serif;font-size:19px;color:#fff;margin:28px 0 12px;padding-left:12px;border-left:3px solid var(--blue);}
+.sub-title{font-size:13px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:1px;margin:18px 0 9px;}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px;margin-bottom:14px;}
+.card-hd{font-weight:700;color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:1px;margin-bottom:11px;}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:13px;}
+.hb{padding:14px 17px;border-radius:8px;margin-bottom:13px;border-left:3px solid;}
+.hb-gold{background:rgba(212,165,71,0.07);border-color:var(--gold);}
+.hb-red{background:rgba(224,82,82,0.07);border-color:var(--red);}
+.hb-green{background:rgba(78,203,113,0.07);border-color:var(--green);}
+.hb-blue{background:rgba(91,156,246,0.07);border-color:var(--blue);}
+.hb-purple{background:rgba(167,139,250,0.07);border-color:var(--purple);}
+.hb-orange{background:rgba(245,137,78,0.07);border-color:var(--orange);}
+.hb-title{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:7px;}
+.hb-gold .hb-title{color:var(--gold);}.hb-red .hb-title{color:var(--red);}.hb-green .hb-title{color:var(--green);}.hb-blue .hb-title{color:var(--blue);}.hb-purple .hb-title{color:var(--purple);}.hb-orange .hb-title{color:var(--orange);}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:9px 0;}
+th{background:rgba(91,156,246,0.11);color:var(--blue);padding:9px 11px;text-align:left;font-size:11px;letter-spacing:1px;text-transform:uppercase;border-bottom:1px solid var(--border);}
+td{padding:8px 11px;border-bottom:1px solid rgba(37,37,53,0.5);vertical-align:top;}
+tr:last-child td{border-bottom:none;}
+ul.sl{list-style:none;padding:0;}
+ul.sl li{padding:5px 0 5px 17px;position:relative;font-size:14px;border-bottom:1px solid rgba(37,37,53,0.35);}
+ul.sl li:last-child{border-bottom:none;}
+ul.sl li::before{content:'▸';position:absolute;left:0;color:var(--blue);}
+.mcq-block{background:var(--card);border:1px solid var(--border);border-radius:10px;margin-bottom:13px;overflow:hidden;}
+.mcq-q{padding:15px 17px 9px;font-size:14px;font-weight:500;line-height:1.65;}
+.qn{color:var(--gold);font-family:'DM Mono',monospace;font-size:11px;font-weight:700;margin-right:5px;}
+.pbox{background:rgba(91,156,246,0.07);border-left:3px solid var(--blue);padding:8px 11px;margin:7px 0;border-radius:0 6px 6px 0;font-size:13px;font-style:italic;}
+.fbox{background:rgba(212,165,71,0.06);border-left:3px solid var(--gold);padding:8px 11px;margin:7px 0;border-radius:0 6px 6px 0;font-size:13px;}
+.mcq-opts{padding:0 17px 7px;display:grid;grid-template-columns:1fr 1fr;gap:6px;}
+.opt{padding:7px 11px;border-radius:6px;font-size:13px;border:1px solid var(--border);cursor:pointer;transition:all .15s;background:transparent;color:var(--text);}
+.opt:hover{border-color:var(--blue);background:rgba(91,156,246,0.07);}
+.opt.correct{background:rgba(78,203,113,0.12);border-color:var(--green);color:var(--green);}
+.opt.wrong{background:rgba(224,82,82,0.07);border-color:rgba(224,82,82,0.23);color:var(--muted);}
+.opt.sel-wrong{background:rgba(224,82,82,0.12);border-color:var(--red);color:var(--red);}
+.reveal-btn{display:block;width:calc(100% - 34px);margin:5px 17px 13px;background:rgba(91,156,246,0.08);border:1px solid rgba(91,156,246,0.23);color:var(--blue);padding:7px;border-radius:6px;font-size:12px;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .2s;font-weight:600;}
+.reveal-btn:hover{background:rgba(91,156,246,0.17);}
+.ans-box{display:none;padding:11px 17px 13px;background:rgba(78,203,113,0.04);border-top:1px solid var(--border);font-size:13px;}
+.ans-box.show{display:block;}
+.ans-label{color:var(--green);font-weight:700;font-size:11px;text-transform:uppercase;margin-bottom:5px;}
+.concept{background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:17px;margin-bottom:13px;}
+.concept-title{font-weight:700;color:#fff;font-size:15px;margin-bottom:9px;}
+.concept-body{font-size:14px;line-height:1.8;}
+.concept-body strong{color:var(--gold);}
+.case-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:13px 15px;margin-bottom:9px;border-left:3px solid var(--purple);}
+.case-name{font-weight:700;color:var(--purple);font-size:14px;margin-bottom:2px;}
+.case-year{color:var(--muted);font-size:11px;margin-bottom:5px;}
+.case-prin{font-size:13px;}
+.case-trick{font-size:12px;color:var(--orange);margin-top:4px;}
+.formula{background:rgba(91,156,246,0.07);border:1px solid rgba(91,156,246,0.18);border-radius:8px;padding:13px 15px;margin:9px 0;font-family:'DM Mono',monospace;font-size:13px;color:var(--blue);}
+.sep{height:1px;background:var(--border);margin:24px 0;}
+.tag{display:inline-block;padding:2px 7px;border-radius:4px;font-size:10px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;margin:1px;}
+.t-hi{background:rgba(224,82,82,0.17);color:var(--red);border:1px solid rgba(224,82,82,0.28);}
+.t-md{background:rgba(212,165,71,0.17);color:var(--gold);border:1px solid rgba(212,165,71,0.28);}
+.t-lo{background:rgba(78,203,113,0.12);color:var(--green);border:1px solid rgba(78,203,113,0.23);}
+footer{border-top:1px solid var(--border);padding:24px 18px;text-align:center;color:var(--muted);font-size:12px;}
+@media(max-width:580px){.mcq-opts{grid-template-columns:1fr;}.grid2{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="badge">⚖ TG LAWCET 2026 — Module 2 of 6</div>
+  <h1>Law of <span>Torts</span></h1>
+  <p>Complete module — negligence, vicarious liability, strict liability, defamation, defences, case laws, and 30+ practice MCQs</p>
+  <div class="nav-links">
+    <a href="tg-lawcet-2026-crashcourse.html">← Main Index</a>
+    <a href="lawcet-module1-constitution.html">Module 1: Constitution</a>
+    <a href="lawcet-module3-contract.html">Module 3: Contract →</a>
+    <a href="lawcet-module4-criminal.html">Module 4: Criminal →</a>
+    <a href="lawcet-module5-reasoning.html">Module 5: Reasoning →</a>
+    <a href="lawcet-module6-currentaffairs.html">Module 6: Current Affairs →</a>
+  </div>
+</div>
+
+<div class="tabs-wrap">
+  <div class="tabs">
+    <button class="tab active" onclick="show('t1',this)">Overview</button>
+    <button class="tab" onclick="show('t2',this)">Negligence</button>
+    <button class="tab" onclick="show('t3',this)">Vicarious Liability</button>
+    <button class="tab" onclick="show('t4',this)">Strict Liability</button>
+    <button class="tab" onclick="show('t5',this)">Defamation</button>
+    <button class="tab" onclick="show('t6',this)">Other Torts</button>
+    <button class="tab" onclick="show('t7',this)">Defences</button>
+    <button class="tab" onclick="show('t8',this)">Key Maxims</button>
+    <button class="tab" onclick="show('t9',this)">Case Laws</button>
+    <button class="tab" onclick="show('t10',this)">MCQ Practice</button>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- OVERVIEW -->
+<div id="t1" class="panel active">
+  <div class="section-hd"><div class="section-num">TORT</div><h2>Torts — Overview & Fundamentals</h2></div>
+
+  <div class="hb hb-blue">
+    <div class="hb-title">📊 Exam Weightage</div>
+    Torts contributes <strong>8–12 marks</strong> in Legal Aptitude. Principle-Fact questions dominate. 6–10 direct application questions every year. <span class="tag t-hi">Must master thoroughly</span>
+  </div>
+
+  <div class="topic-title">What is a Tort?</div>
+  <div class="concept">
+    <div class="concept-body">
+      A <strong>tort</strong> is a civil wrong (not a crime) for which the remedy is unliquidated damages (compensation determined by court).<br><br>
+      <strong>Key characteristics:</strong><br>
+      • Civil wrong — between private individuals<br>
+      • Remedy: Unliquidated damages (court decides amount) — unlike contract where damages are calculated<br>
+      • No specific statute required — common law based (judge-made law)<br>
+      • Can be both a tort AND a crime simultaneously (e.g., assault)<br><br>
+      <strong>Tort vs Crime vs Contract breach:</strong><br>
+      <table>
+        <tr><th>Feature</th><th>Tort</th><th>Crime</th><th>Contract Breach</th></tr>
+        <tr><td>Nature</td><td>Civil wrong</td><td>Public wrong</td><td>Civil wrong</td></tr>
+        <tr><td>Who sues?</td><td>Aggrieved person</td><td>State (prosecution)</td><td>Other party</td></tr>
+        <tr><td>Remedy</td><td>Unliquidated damages</td><td>Punishment</td><td>Liquidated damages</td></tr>
+        <tr><td>Standard of proof</td><td>Balance of probabilities</td><td>Beyond reasonable doubt</td><td>Balance of probabilities</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="topic-title">Elements of a Tort</div>
+  <div class="concept">
+    <div class="concept-body">
+      To establish tort liability, the plaintiff must prove:<br><br>
+      <strong>1. Wrongful Act or Omission:</strong> The defendant did something they shouldn't have, or failed to do something they should have.<br>
+      <strong>2. Legal Damage (Injuria):</strong> The act must cause legal injury — violation of a legal right. Mere damage without legal right violation = no tort (Damnum Sine Injuria).<br>
+      <strong>3. Legal Remedy:</strong> The damage must give rise to a legal remedy (usually damages).<br><br>
+      <strong>Two important maxims distinguishing types of cases:</strong><br>
+      • <em>Injuria Sine Damno:</em> Legal injury without actual damage — still actionable (e.g., trespass)<br>
+      • <em>Damnum Sine Injuria:</em> Actual damage without legal injury — NOT actionable (e.g., lawful competition)<br><br>
+      <strong>MOST TESTED EXAM CONCEPT:</strong> These two maxims appear in questions EVERY YEAR in some form.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hd">Torts — Quick Reference (Frequency Table)</div>
+    <table>
+      <tr><th>Tort</th><th>Core Element</th><th>Key Defense</th><th>LAWCET Frequency</th></tr>
+      <tr><td>Negligence</td><td>Duty + Breach + Damage</td><td>Volenti, Contributory Neg.</td><td><span class="tag t-hi">★★★★★</span></td></tr>
+      <tr><td>Vicarious Liability</td><td>Employment + course of duty</td><td>Independent contractor, frolic</td><td><span class="tag t-hi">★★★★★</span></td></tr>
+      <tr><td>Strict Liability</td><td>Non-natural use + escape</td><td>Act of God, plaintiff's default</td><td><span class="tag t-hi">★★★★★</span></td></tr>
+      <tr><td>Defamation</td><td>False + published + reputation</td><td>Truth, fair comment, privilege</td><td><span class="tag t-hi">★★★★</span></td></tr>
+      <tr><td>Nuisance (Private)</td><td>Unreasonable interference with land</td><td>Prescription, statutory authority</td><td><span class="tag t-md">★★★</span></td></tr>
+      <tr><td>Battery</td><td>Direct + intentional harmful contact</td><td>Consent, self-defense</td><td><span class="tag t-md">★★★</span></td></tr>
+      <tr><td>Assault</td><td>Apprehension of immediate battery</td><td>Consent, self-defense</td><td><span class="tag t-md">★★★</span></td></tr>
+      <tr><td>Trespass</td><td>Direct unauthorized entry</td><td>License, necessity</td><td><span class="tag t-md">★★★</span></td></tr>
+      <tr><td>Malicious Prosecution</td><td>False charges + malice + no cause</td><td>Reasonable cause</td><td><span class="tag t-lo">★★</span></td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- NEGLIGENCE -->
+<div id="t2" class="panel">
+  <div class="section-hd"><div class="section-num">NEG</div><h2>Negligence — Most Important Tort</h2></div>
+
+  <div class="hb hb-red">
+    <div class="hb-title">🎯 5–8 Questions Every Year — Master This Completely</div>
+    Negligence is the most tested tort in LAWCET. Understand all elements, the "but-for" test, the defences, and all the major cases.
+  </div>
+
+  <div class="topic-title">Definition and Elements</div>
+  <div class="concept">
+    <div class="concept-body">
+      Negligence = breach of a legal duty to take care resulting in damage to the plaintiff.<br><br>
+      <strong>Three Essential Elements (DBD Formula):</strong><br><br>
+      <strong>D — Duty of Care:</strong><br>
+      The defendant must owe a legal duty of care to the plaintiff.<br>
+      "Neighbour test" from Donoghue v Stevenson: You must take reasonable care to avoid acts/omissions which you can reasonably foresee would be likely to injure your "neighbour" (those so closely and directly affected by your act that you ought reasonably to have them in contemplation).<br><br>
+      <strong>B — Breach of Duty:</strong><br>
+      The defendant must have failed to meet the standard of a "reasonable person" in the circumstances.<br>
+      Standard: Objective — what would a REASONABLE PERSON have done?<br>
+      Professionals: Higher standard — what would a REASONABLE PROFESSIONAL in that field have done?<br><br>
+      <strong>D — Damage:</strong><br>
+      The breach must have caused actual damage to the plaintiff.<br>
+      Causation test: <em>"But for" test</em> — But for the defendant's breach, would the damage have occurred?<br>
+      If damage would have occurred ANYWAY → No liability (Barnett v Chelsea Hospital)
+    </div>
+  </div>
+
+  <div class="formula">NEGLIGENCE = Duty of Care + Breach of Duty + Damage caused by breach</div>
+
+  <div class="topic-title">Duty of Care — Deep Dive</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Donoghue v Stevenson (1932):</strong> Mrs Donoghue drank ginger beer with a decomposed snail. Held: manufacturer owed duty of care to ultimate consumer. Created the "neighbour principle."<br><br>
+      <strong>Neighbour Principle (Lord Atkin):</strong> "You must take reasonable care to avoid acts or omissions which you can reasonably foresee would be likely to injure your neighbour. Who is my neighbour? Persons who are so closely and directly affected by my act that I ought reasonably to have them in contemplation."<br><br>
+      <strong>Categories where duty is well established:</strong><br>
+      • Doctor → Patient<br>
+      • Employer → Employee<br>
+      • Manufacturer → Consumer<br>
+      • Driver → Road users<br>
+      • Occupier → Visitor<br>
+      • Solicitor → Client<br><br>
+      <strong>Where duty is NOT automatically established:</strong><br>
+      • Pure economic loss (generally no duty — Spartan Steel case)<br>
+      • Psychiatric injury (requires proximity)<br>
+      • Omissions (generally no duty to rescue a stranger)<br>
+      • Third parties' acts (limited duty to prevent others from causing harm)
+    </div>
+  </div>
+
+  <div class="topic-title">Standard of Care</div>
+  <div class="concept">
+    <div class="concept-body">
+      The standard is that of a <strong>"Reasonable Man"</strong> — the ordinary, reasonable, prudent person.<br><br>
+      <strong>Key rule:</strong> Objective standard — not what THIS defendant thought was careful, but what a reasonable person would have done.<br><br>
+      <strong>Factors in determining breach (whether standard was met):</strong><br>
+      1. <em>Probability of harm:</em> Higher probability → more care required<br>
+      2. <em>Magnitude of potential harm:</em> More serious harm → more precaution needed<br>
+      3. <em>Cost of precaution:</em> Cheap precaution not taken → more likely negligent<br>
+      4. <em>Social utility of defendant's conduct:</em> Emergency services get more leeway<br><br>
+      <strong>Professional standard:</strong> A surgeon is judged by the standard of a REASONABLE SURGEON, not a reasonable layperson. The "Bolam Test" (UK): A doctor is not negligent if acting in accordance with a practice accepted by a responsible body of medical opinion.<br><br>
+      <strong>Exam scenario pattern:</strong> "A doctor fails to diagnose a rare condition that most doctors also miss." → Apply reasonable doctor standard → likely NOT negligent.<br>
+      "A doctor leaves a surgical tool inside the patient." → Below ANY reasonable standard → definitely negligent.
+    </div>
+  </div>
+
+  <div class="topic-title">Res Ipsa Loquitur — "The Thing Speaks for Itself"</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>When it applies:</strong> In some cases, the very occurrence of the accident is evidence of negligence — the facts speak for themselves.<br><br>
+      <strong>Three conditions for Res Ipsa Loquitur:</strong><br>
+      1. The accident is of a type that doesn't normally occur without negligence<br>
+      2. The thing causing the injury was under the defendant's sole control<br>
+      3. The plaintiff did not contribute to the accident<br><br>
+      <strong>Effect:</strong> The burden of proof shifts to the DEFENDANT to explain how the accident occurred without negligence. It doesn't automatically establish liability — defendant can rebut.<br><br>
+      <strong>Classic examples:</strong><br>
+      • Surgical scissors left inside patient after operation<br>
+      • Barrel of flour falls from warehouse window onto pedestrian<br>
+      • Aircraft falls from sky on a clear day<br>
+      • Drinking water contains harmful substances without explanation<br><br>
+      <strong>Exam trap:</strong> Res Ipsa Loquitur does NOT eliminate the need to prove all elements of negligence — it just creates a presumption of negligence that the defendant must rebut.
+    </div>
+  </div>
+
+  <div class="topic-title">Causation — The "But For" Test</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Barnett v Chelsea & Kensington Hospital (1969):</strong><br>
+      A nurse sent away a man who came with stomach pains without seeing a doctor. He later died of arsenic poisoning. HELD: No liability — even with prompt treatment, he would have died. The breach did NOT cause the death.<br><br>
+      <strong>"But For" Test:</strong> But for the defendant's breach, would the plaintiff have suffered the harm?<br>
+      • If YES (harm would have occurred anyway) → No causation → No liability<br>
+      • If NO (harm would NOT have occurred but for breach) → Causation established → Potential liability<br><br>
+      <strong>Exam Pattern (appears almost every year):</strong><br>
+      "Doctor negligently fails to diagnose cancer. Patient later dies. Evidence shows even with correct diagnosis, cancer was at untreatable stage and patient would have died anyway."<br>
+      → No causation → Doctor NOT liable for death (though possibly for distress/failure of duty itself)<br><br>
+      <strong>Remoteness of damage:</strong> "The Wagon Mound" rule — defendant only liable for reasonably foreseeable types of damage, not all damage. If type of harm is not foreseeable → too remote → no liability.
+    </div>
+  </div>
+</div>
+
+<!-- VICARIOUS LIABILITY -->
+<div id="t3" class="panel">
+  <div class="section-hd"><div class="section-num">VL</div><h2>Vicarious Liability — Every Year</h2></div>
+
+  <div class="hb hb-red">
+    <div class="hb-title">🎯 Appears in 9/10 Years — 3–5 Questions</div>
+    Vicarious liability = one person is liable for the tort of another. The classic form is employer–employee liability. Master the "course of employment" test.
+  </div>
+
+  <div class="topic-title">Definition and Basis</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Vicarious liability</strong> arises when one person is held liable for the tort of another based on a special relationship between them.<br><br>
+      <strong>Why vicarious liability?</strong><br>
+      • Employer benefits from employee's work → should bear the risks too<br>
+      • Employer has power to select/train/supervise employees<br>
+      • Employer usually has deeper pockets (can compensate)<br>
+      • Employee may be insolvent<br><br>
+      <strong>Relationships creating vicarious liability:</strong><br>
+      1. <em>Master-Servant (Employer-Employee):</em> Most common — master liable for servant's torts in course of employment<br>
+      2. <em>Principal-Agent:</em> Principal liable for agent's acts within scope of authority<br>
+      3. <em>Partners:</em> Each partner liable for torts of other partners in course of partnership business<br>
+      4. <em>Owner-Vehicle:</em> Owner liable if vehicle driven with consent for owner's purpose
+    </div>
+  </div>
+
+  <div class="topic-title">The Test: Employee vs Independent Contractor</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Vicarious liability only arises for EMPLOYEES — not independent contractors!</strong><br><br>
+      <strong>How to distinguish Employee vs Independent Contractor:</strong><br><br>
+      <table>
+        <tr><th>Feature</th><th>Employee (Servant)</th><th>Independent Contractor</th></tr>
+        <tr><td>Control</td><td>Employer controls WHAT and HOW work is done</td><td>Contractor controls HOW; employer only controls WHAT</td></tr>
+        <tr><td>Tools</td><td>Employer provides tools</td><td>Contractor uses own tools</td></tr>
+        <tr><td>Integration</td><td>Integral part of employer's business</td><td>Works for many clients</td></tr>
+        <tr><td>Risk</td><td>Employer bears business risk</td><td>Contractor bears own risk</td></tr>
+        <tr><td>Tax</td><td>TDS deducted by employer</td><td>Files own taxes</td></tr>
+      </table><br>
+      <strong>The "Control Test":</strong> The primary test — can the employer control not just WHAT the employee does but HOW they do it? If yes → employee → vicarious liability applies.<br><br>
+      <strong>Exam trap:</strong> A plumber hired to fix pipes at a factory who injures a customer → independent contractor → factory NOT vicariously liable. But a plumber on factory's payroll who injures someone while doing assigned work → employee → factory liable.
+    </div>
+  </div>
+
+  <div class="topic-title">Course of Employment — The Critical Test</div>
+  <div class="concept">
+    <div class="concept-body">
+      Even if someone is an employee, employer is only liable if the tort was committed <strong>during the course of employment</strong>.<br><br>
+      <strong>Acts in "course of employment" (employer LIABLE):</strong><br>
+      • Acts the employee is authorized to do<br>
+      • Unauthorized ways of doing authorized acts<br>
+      • Acts for the employer's benefit (even if prohibited method)<br>
+      • Acts during working hours at workplace<br>
+      • Acts incidental to employment<br><br>
+      <strong>FROLIC — employer NOT liable:</strong><br>
+      When the employee goes on a "frolic of his own" — completely detours from employment for personal reasons — employer is NOT liable.<br><br>
+      <strong>Frolic vs Deviation:</strong><br>
+      • <em>Deviation:</em> Minor departure from route/instructions — employer still liable (e.g., delivery driver takes slightly different route)<br>
+      • <em>Frolic:</em> Substantial departure for personal purpose — employer NOT liable (e.g., delivery driver goes 20 miles away to visit girlfriend during work hours)<br><br>
+      <strong>Limpus v London General Omnibus Co (1862):</strong> Bus driver was prohibited from racing other buses. He did it anyway and caused accident. HELD: Employer liable — unauthorized method of doing authorized act (driving the bus).<br><br>
+      <strong>Memory Trick:</strong> FROLIC = Far departure → Fault of employee alone. DEVIATION = small Detour → employer still Dragged in.
+    </div>
+  </div>
+
+  <div class="topic-title">Fraud and Crime — Employer Still Liable?</div>
+  <div class="concept">
+    <div class="concept-body">
+      Traditionally: Employer not liable for employee's fraud/crime.<br>
+      BUT modern position (Lloyd v Grace Smith & Co, 1912):<br><br>
+      <strong>Lloyd v Grace Smith & Co (1912):</strong><br>
+      A solicitor's clerk fraudulently induced a client to transfer property to himself. HELD: The firm was vicariously liable — the clerk was acting within the scope of his apparent authority (handling clients' property transactions was his job), even though he did so for personal gain.<br><br>
+      <strong>Rule:</strong> If the employee was acting within the scope of APPARENT AUTHORITY given by the employer, the employer is liable even for fraud/crime, as long as the act is within the general class of acts the employee was hired to do.<br><br>
+      <strong>Exam pattern:</strong> "Bank clerk uses bank's systems to defraud customers for personal profit during bank hours." → Bank IS liable (within course and scope of employment duties).<br>
+      "Bank clerk breaks into customer's house on Sunday to steal valuables." → Bank NOT liable (frolic; unrelated to employment).
+    </div>
+  </div>
+
+  <div class="hb hb-gold">
+    <div class="hb-title">🔑 Vicarious Liability Checklist (Use in Exam)</div>
+    Step 1: Is there an employer-employee relationship? (Control test) → If NO: independent contractor → NO VL<br>
+    Step 2: Was the tort committed in the course of employment? → If NO: frolic → NO VL<br>
+    Step 3: Does it matter that the employer prohibited the specific act? → NO — if it's an unauthorized way of doing authorized work, employer still liable<br>
+    Step 4: Does it matter that employee gained personally? → NO — if within scope of employment duties, employer still liable (Lloyd v Grace Smith)
+  </div>
+</div>
+
+<!-- STRICT LIABILITY -->
+<div id="t4" class="panel">
+  <div class="section-hd"><div class="section-num">SL</div><h2>Strict & Absolute Liability</h2></div>
+
+  <div class="topic-title">Rylands v Fletcher — Strict Liability</div>
+  <div class="concept">
+    <div class="concept-title">Rylands v Fletcher (1868) — House of Lords</div>
+    <div class="concept-body">
+      <strong>Facts:</strong> Fletcher had a reservoir built on his land. Unknown to the builder, there were old mine shafts under the land. When reservoir was filled, water burst through the shafts and flooded Rylands' mine. No negligence by Fletcher.<br><br>
+      <strong>Rule (Lord Blackburn):</strong> "A person who, for his own purposes, brings on his land and collects and keeps there anything likely to do mischief if it escapes, must keep it at his peril, and if he does not do so, is prima facie answerable for all the damage which is the natural consequence of its escape."<br><br>
+      <strong>Elements of Strict Liability under Rylands v Fletcher:</strong><br><br>
+      <strong>1. Dangerous Thing:</strong> The thing brought on land must be dangerous — capable of causing mischief if it escapes. (Water, explosives, gas, electricity, sewage, fumes, fire, animals)<br><br>
+      <strong>2. Non-Natural Use:</strong> The use of land must be non-natural. Natural use = things naturally present on land. Non-natural = bringing something additional to land not naturally there, or using land in a special way.<br>
+      Example: Water naturally collects in rain = natural. Building reservoir = non-natural.<br><br>
+      <strong>3. Escape:</strong> The dangerous thing must ESCAPE from the defendant's land to the plaintiff's land or elsewhere.<br>
+      Note: If plaintiff is on defendant's land when injury occurs = no liability under this rule.<br><br>
+      <strong>4. Damage:</strong> The escape must cause damage to the plaintiff.
+    </div>
+  </div>
+
+  <div class="hb hb-gold">
+    <div class="hb-title">🔑 Memory: RNE = Rylands = Non-Natural use + Escape = liability</div>
+    No need to prove negligence. Liability is STRICT — defendant liable even if took all reasonable care.
+  </div>
+
+  <div class="card">
+    <div class="card-hd">Defences to Rylands v Fletcher</div>
+    <table>
+      <tr><th>Defence</th><th>Explanation</th><th>Example</th></tr>
+      <tr><td>Act of God</td><td>Escape due to natural forces beyond human control (unprecedented flood, earthquake)</td><td>Extraordinary rainfall causes reservoir to overflow — not foreseeable</td></tr>
+      <tr><td>Plaintiff's own default</td><td>Plaintiff's own act caused the escape/damage</td><td>Plaintiff digs near boundary wall causing it to collapse</td></tr>
+      <tr><td>Consent of plaintiff</td><td>Plaintiff agreed to have the thing on defendant's land</td><td>Plaintiff allowed defendant to store chemicals near shared boundary</td></tr>
+      <tr><td>Act of a Stranger</td><td>Escape caused by unforeseeable act of a third party</td><td>Unknown person deliberately opens valve</td></tr>
+      <tr><td>Statutory Authority</td><td>Act done under statutory authority</td><td>Railway authorized by statute to run trains; spark causes fire</td></tr>
+    </table>
+  </div>
+
+  <div class="topic-title">Absolute Liability — Indian Rule</div>
+  <div class="concept">
+    <div class="concept-title">M.C. Mehta v Union of India (1987) — The Oleum Gas Leak Case</div>
+    <div class="concept-body">
+      <strong>Facts:</strong> Oleum gas leaked from Shriram Food and Fertilizers factory in Delhi, causing harm to people in surrounding areas.<br><br>
+      <strong>Court's Ruling (Justice P.N. Bhagwati):</strong> Enterprises engaged in hazardous or inherently dangerous activities that pose potential threat to the health and safety of persons living in surrounding areas are under an ABSOLUTE and NON-DELEGABLE duty to ensure that NO harm results.<br><br>
+      <strong>Absolute Liability vs Strict Liability (Rylands):</strong><br>
+      <table>
+        <tr><th>Feature</th><th>Strict Liability (Rylands)</th><th>Absolute Liability (M.C. Mehta)</th></tr>
+        <tr><td>Origin</td><td>English common law</td><td>Indian Supreme Court</td></tr>
+        <tr><td>Defences</td><td>Act of God, consent, etc. available</td><td>NO DEFENCES WHATSOEVER</td></tr>
+        <tr><td>Who it applies to</td><td>Any person</td><td>Enterprises engaged in hazardous industry</td></tr>
+        <tr><td>Nature</td><td>Strict (rebuttable)</td><td>Absolute (no exceptions)</td></tr>
+        <tr><td>Damages</td><td>Ordinary damages</td><td>Can be EXEMPLARY damages proportionate to enterprise's capacity</td></tr>
+      </table><br>
+      <strong>Also confirmed in:</strong> Bhopal Gas Tragedy (Union Carbide Case) — though settled out of court.<br><br>
+      <strong>Key exam point:</strong> M.C. Mehta OVERRIDES Rylands v Fletcher in India for hazardous industries. Even Act of God is NO defence under absolute liability.
+    </div>
+  </div>
+</div>
+
+<!-- DEFAMATION -->
+<div id="t5" class="panel">
+  <div class="section-hd"><div class="section-num">DEF</div><h2>Defamation — Libel & Slander</h2></div>
+
+  <div class="topic-title">What is Defamation?</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Defamation</strong> = Publication of a false statement of fact about a person that tends to lower their reputation in the estimation of right-thinking members of society.<br><br>
+      <strong>Two Types:</strong><br>
+      • <em>Libel:</em> Defamation in PERMANENT FORM — written, printed, broadcast, pictures, statues. Actionable per se (without proving special damage).<br>
+      • <em>Slander:</em> Defamation in TRANSIENT FORM — spoken words, gestures. Generally requires proof of actual (special) damage (with exceptions).<br><br>
+      <strong>Memory:</strong> <em>Libel = Leave a permanent mark (written). Slander = Sounds/spoken (temporary).</em>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hd">Three Elements of Defamation</div>
+    <table>
+      <tr><th>#</th><th>Element</th><th>Explanation</th><th>Exam trap</th></tr>
+      <tr><td>1</td><td>Statement must be DEFAMATORY</td><td>Lowers plaintiff's reputation; exposes to ridicule, hatred, or contempt; causes others to shun</td><td>Statement of opinion (not fact) ≠ defamation; must be statement of fact</td></tr>
+      <tr><td>2</td><td>Statement must REFER TO PLAINTIFF</td><td>Plaintiff must be identified — need not be named; can be identified by description or context</td><td>Statement about a class ("all lawyers are dishonest") generally NOT actionable — unless specific plaintiff identifiable</td></tr>
+      <tr><td>3</td><td>Statement must be PUBLISHED</td><td>Communicated to at least one person OTHER than the plaintiff</td><td>Letter to plaintiff alone = NOT published = no defamation. Husband-wife communication = generally no publication</td></tr>
+    </table>
+  </div>
+
+  <div class="topic-title">Defences to Defamation</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>1. Justification (Truth):</strong><br>
+      If the statement is TRUE, it is a complete defence. "Truth is an absolute defence to defamation." Even if harmful, the truth cannot be defamatory.<br>
+      In India (civil law): Truth alone is a defence.<br>
+      In criminal defamation (Sec 499 IPC/BNS): Truth + public good required.<br><br>
+      <strong>2. Fair Comment:</strong><br>
+      Honest opinion/comment on a matter of PUBLIC INTEREST.<br>
+      Requirements: (a) Must be comment, not statement of fact; (b) Must be on matter of public interest; (c) Must be fair (based on true facts); (d) Must be honest belief<br>
+      Example: Newspaper editorial criticizing a minister's policies = fair comment<br><br>
+      <strong>3. Privilege:</strong><br>
+      (a) <em>Absolute Privilege:</em> No action can be brought regardless of malice.<br>
+      — Parliamentary proceedings (MPs cannot be sued for anything said in Parliament)<br>
+      — Judicial proceedings (judges, lawyers, witnesses — statements in court)<br>
+      — State communications between high officials<br><br>
+      (b) <em>Qualified Privilege:</em> Protection unless MALICE is proved.<br>
+      — Statements made in discharge of duty (employer giving reference)<br>
+      — Statements made in protection of common interest (newspaper reporting public concern)<br>
+      — Statements made to person with corresponding duty to receive them<br><br>
+      <strong>Exam trap:</strong> Absolute privilege = even malicious statements protected (MPs in Parliament). Qualified privilege = malice destroys the defence.
+    </div>
+  </div>
+</div>
+
+<!-- OTHER TORTS -->
+<div id="t6" class="panel">
+  <div class="section-hd"><div class="section-num">OTH</div><h2>Other Important Torts</h2></div>
+
+  <div class="topic-title">Assault and Battery</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Battery:</strong> Direct and intentional application of force to another person without consent.<br>
+      • Requires: (1) Act (2) Intentional (3) Causes contact with plaintiff's person (4) Without consent<br>
+      • "Force" doesn't require injury — any unwanted contact sufficient (touching someone's clothes = battery)<br>
+      • Actionable per se — no need to prove damage<br>
+      • Example: A punches B. Doctor operates without consent. Police officer unlawfully uses force.<br><br>
+      <strong>Assault:</strong> An act that causes the plaintiff to reasonably apprehend that the defendant is about to commit battery on them.<br>
+      • Requires: (1) Act that causes (2) Reasonable apprehension (3) Of imminent battery<br>
+      • Words alone generally insufficient — must be combined with overt act<br>
+      • Example: Raising fist menacingly within striking distance = assault. Written threat = generally not assault (too distant).<br><br>
+      <strong>KEY DIFFERENCE:</strong> Battery = contact already made. Assault = apprehension of contact (no contact yet needed).<br>
+      <strong>Sequence:</strong> Assault often precedes battery (first you're scared, then you're hit), but they're separate torts — battery can occur without prior assault (from behind).
+    </div>
+  </div>
+
+  <div class="topic-title">Nuisance</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Private Nuisance:</strong> Unlawful interference with a person's use or enjoyment of land, or some right over or in connection with it.<br><br>
+      Requirements:<br>
+      (1) Indirect interference (direct = trespass)<br>
+      (2) Unreasonable — taking into account: character of neighbourhood, duration, sensitivity of plaintiff, malice<br>
+      (3) Damage to land or interference with enjoyment<br><br>
+      <strong>Who can sue?</strong> Only persons with interest in land (occupiers, owners). Mere family members cannot sue (Malone v Laskey).<br><br>
+      <strong>Examples:</strong> Factory noise making neighbour's house uninhabitable. Fumes from factory damaging crops. Industrial vibration cracking neighbour's walls.<br><br>
+      <strong>Public Nuisance:</strong> Unlawful act or omission which endangers or interferes with the GENERAL PUBLIC — it affects a class of people, not just one individual.<br>
+      Example: Blocking public road. Contaminating public water supply. Selling adulterated food.<br>
+      It's a CRIME prosecuted by the State, but an individual can also sue if they suffer SPECIAL DAMAGE beyond the general public (example: business owner suffers special loss due to road obstruction).<br><br>
+      <strong>Defence: Statutory Authority:</strong> If statute authorizes the activity, nuisance action may fail (but must be done without negligence).
+    </div>
+  </div>
+
+  <div class="topic-title">Trespass to Land</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Trespass to land</strong> = Direct and intentional entry onto another's land without authorization.<br><br>
+      • Actionable per se — no damage needs to be proved (Injuria Sine Damno applies here)<br>
+      • "Direct" entry — entry must be direct, not consequential<br>
+      • Intent required — but intent to enter (not to trespass); bona fide mistake is no defence<br>
+      • Covers: walking on, throwing objects onto, driving over, digging in another's land<br>
+      • Also covers: remaining on land after permission expires; placing objects on another's land<br><br>
+      <strong>Cuius est solum:</strong> Ownership of land extends upwards and downwards — so unauthorized overhead cables = trespass, unauthorized drilling underground = trespass.<br><br>
+      <strong>Defences:</strong> License (express or implied permission), necessity, authority of law (police with warrant).
+    </div>
+  </div>
+
+  <div class="topic-title">Malicious Prosecution</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Malicious Prosecution</strong> = Person A files false criminal charges against person B maliciously and without reasonable cause, B is acquitted, and suffers damage.<br><br>
+      <strong>Five Elements:</strong><br>
+      1. <em>Prosecution by defendant:</em> Defendant initiated or was instrumental in the prosecution<br>
+      2. <em>Terminated in plaintiff's favour:</em> Plaintiff was acquitted/charges dropped<br>
+      3. <em>Absence of reasonable and probable cause:</em> Defendant had no genuine honest belief in guilt<br>
+      4. <em>Malice:</em> Improper motive — spite, revenge, or improper purpose (not just mistake)<br>
+      5. <em>Damage:</em> Damage to reputation, health, property, or freedom<br><br>
+      <strong>Key exam point:</strong> Both absence of reasonable cause AND malice must be present — malice alone is not enough. High threshold.<br><br>
+      <strong>Difference from false imprisonment:</strong> Malicious prosecution = wrong use of legal process (court involved). False imprisonment = direct detention without court involvement.
+    </div>
+  </div>
+</div>
+
+<!-- DEFENCES -->
+<div id="t7" class="panel">
+  <div class="section-hd"><div class="section-num">DEF</div><h2>Defences in Tort</h2></div>
+
+  <div class="hb hb-blue">
+    <div class="hb-title">🎯 Defences Appear in 6–8 Questions Every Year — Usually as part of principle-fact questions</div>
+    Know which defences are COMPLETE (eliminate liability entirely) vs PARTIAL (reduce damages only).
+  </div>
+
+  <div class="topic-title">1. Volenti Non Fit Injuria — Consent</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Latin:</strong> "No injury to one who consents."<br>
+      <strong>Rule:</strong> If the plaintiff voluntarily consented to the risk of harm, they cannot sue when that harm occurs.<br><br>
+      <strong>Requirements:</strong><br>
+      (1) <em>Knowledge of the risk:</em> Plaintiff must know the EXACT nature and extent of the risk<br>
+      (2) <em>Free consent:</em> Consent must be free (not under economic compulsion, duress, etc.)<br>
+      (3) <em>Voluntary assumption:</em> Plaintiff freely agreed to accept the risk<br><br>
+      <strong>Limits of Volenti:</strong><br>
+      • Consent to risk ≠ Consent to negligence. Example: Sports player consents to normal match risks, NOT to an opponent's intentional foul.<br>
+      • Employee cases: Employee may not truly "volunteer" if they fear losing job — courts reluctant to apply volenti in workplace situations (Smith v Baker & Sons)<br>
+      • Rescuers: A professional rescuer (firefighter) going to rescue does NOT consent to the risk → volenti doesn't apply (Haynes v Harwood)<br><br>
+      <strong>Effect:</strong> Complete defence — eliminates all liability.
+    </div>
+  </div>
+
+  <div class="topic-title">2. Contributory Negligence</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Rule:</strong> If the plaintiff was also negligent and that negligence contributed to their own injury, their damages may be reduced.<br><br>
+      <strong>Old Common Law rule:</strong> Contributory negligence was a COMPLETE bar to recovery (plaintiff got nothing).<br>
+      <strong>Modern rule (India — Law Reform Act / common law development):</strong> Contributory negligence is a PARTIAL defence — reduces damages proportionally. Court apportions blame.<br><br>
+      <strong>Last Opportunity Rule:</strong> If defendant had the LAST opportunity to avoid the accident and failed, defendant is fully liable (even if plaintiff was also negligent earlier).<br><br>
+      <strong>Exam pattern:</strong><br>
+      "Driver was speeding. Cyclist also failed to signal. Accident occurred. Who is liable?"<br>
+      → Both contributed. Damages apportioned based on degree of fault.<br><br>
+      <strong>Effect:</strong> PARTIAL defence — reduces (not eliminates) damages.
+    </div>
+  </div>
+
+  <div class="topic-title">3. Act of God (Vis Major)</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Rule:</strong> Defendant not liable if harm caused by extraordinary, unforeseeable natural event beyond human control.<br><br>
+      <strong>Requirements:</strong><br>
+      (1) Natural event (not human-made)<br>
+      (2) Extraordinary — beyond what is humanly foreseeable<br>
+      (3) No negligence by defendant in facing/preparing for it<br><br>
+      <strong>Example:</strong> An unprecedented hurricane (not predicted by any scientific measure) causes a factory's chemical tank to burst, spilling chemicals onto neighbour's land. → Act of God defence may succeed.<br><br>
+      <strong>NOT Act of God:</strong> Heavy rainfall during monsoon season is foreseeable — defendant should have prepared → NOT act of God → liable.<br><br>
+      <strong>Effect:</strong> Complete defence in negligence and Rylands v Fletcher. NOT a defence in Absolute Liability (M.C. Mehta rule).
+    </div>
+  </div>
+
+  <div class="topic-title">4. Private Defence</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Rule:</strong> A person may use reasonable force to protect themselves, others, or their property from unlawful threat.<br><br>
+      <strong>Requirements:</strong><br>
+      (1) Imminent danger/threat<br>
+      (2) Reasonable force (proportionate — not excessive)<br>
+      (3) Only as much force as necessary<br><br>
+      <strong>Limits:</strong><br>
+      • Cannot use excessive force → if you use more force than reasonable, you become the wrongdoer<br>
+      • Property: Can use force to defend property but less force than for personal defence<br>
+      • Example: If burglar is fleeing, you cannot shoot him in the back — threat has passed<br><br>
+      <strong>Effect:</strong> Complete defence if conditions met; partial defence if force was excessive.
+    </div>
+  </div>
+
+  <div class="topic-title">5. Statutory Authority</div>
+  <div class="concept">
+    <div class="concept-body">
+      <strong>Rule:</strong> If an act is authorized by statute, no tortious liability arises even if it causes harm — provided the authority is used without negligence.<br><br>
+      <strong>Types:</strong><br>
+      • <em>Absolute/Mandatory Authority:</em> Statute commands the act → complete defence even if harm results (as long as not negligent in execution)<br>
+      • <em>Permissive Authority:</em> Statute permits but doesn't require → not a complete defence; must be done with care; nuisance may still arise<br><br>
+      <strong>Example:</strong> Railways authorized by statute to run trains. Sparks from train cause fire. If not negligent in operation = statutory authority = no liability for nuisance from normal operation.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hd">Defences Summary — Quick Reference</div>
+    <table>
+      <tr><th>Defence</th><th>Type</th><th>Effect</th><th>Applies to</th><th>Does NOT apply to</th></tr>
+      <tr><td>Volenti Non Fit Injuria</td><td>Complete</td><td>Eliminates all liability</td><td>Most torts</td><td>Cases where consent obtained by fraud; employee compulsion cases</td></tr>
+      <tr><td>Contributory Negligence</td><td>Partial</td><td>Reduces damages proportionally</td><td>Negligence</td><td>Intentional torts generally</td></tr>
+      <tr><td>Act of God</td><td>Complete</td><td>Eliminates all liability</td><td>Negligence, Strict Liability (Rylands)</td><td>Absolute Liability (M.C. Mehta)</td></tr>
+      <tr><td>Statutory Authority</td><td>Complete</td><td>Eliminates liability if no negligence</td><td>Nuisance, various torts</td><td>Cases where authority exceeded or negligently exercised</td></tr>
+      <tr><td>Private Defence</td><td>Complete (if proportionate)</td><td>Eliminates liability</td><td>Battery, trespass</td><td>Cases where excessive force used</td></tr>
+      <tr><td>Necessity</td><td>Sometimes complete</td><td>Justifies harm to prevent greater harm</td><td>Various torts</td><td>Cases where damage caused was disproportionate</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- KEY MAXIMS -->
+<div id="t8" class="panel">
+  <div class="section-hd"><div class="section-num">MAX</div><h2>Key Tort Law Maxims</h2></div>
+
+  <div class="concept">
+    <div class="concept-title">Damnum Sine Injuria vs Injuria Sine Damno — THE MOST TESTED PAIR</div>
+    <div class="concept-body">
+      <strong>DAMNUM SINE INJURIA</strong> = Damage without legal injury<br>
+      • Actual harm suffered, but NO legal right was violated<br>
+      • Result: NO legal remedy — court cannot compensate<br>
+      • Example: Competitor opens shop next to you → you lose business → this is "damage" but NOT violation of any legal right → no tort claim<br>
+      • Case: Gloucester Grammar School case — schoolmaster set up competing school; original school lost students → no remedy<br><br>
+      <strong>INJURIA SINE DAMNO</strong> = Legal injury without actual damage<br>
+      • Legal right was violated, BUT no actual (measurable) harm happened<br>
+      • Result: Actionable — plaintiff can sue even without proving damage (nominal damages)<br>
+      • Example: Someone trespasses on your land but causes no damage → trespass is still actionable<br>
+      • Example: Someone wrongfully prevents you from voting → no financial loss but legal right violated → actionable<br>
+      • Case: Ashby v White (1703) — returning officer refused to allow plaintiff to vote (though plaintiff's candidate won). HELD: Actionable — violation of voting right even without loss.<br><br>
+      <strong>Memory:</strong> INJURIA = Injury to right (legal). DAMNUM = Damage (physical/financial).<br>
+      D-S-I: Damage without Injuria (legal injury) → No remedy<br>
+      I-S-D: Injuria (legal injury) without Damage → Remedy available
+    </div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Res Ipsa Loquitur — The Thing Speaks for Itself</div>
+    <div class="concept-body">
+      When this applies: The very nature of the accident creates inference of negligence. Burden shifts to defendant to disprove.<br><br>
+      Conditions: (1) Accident doesn't normally happen without negligence (2) Thing causing injury in defendant's control (3) Plaintiff didn't cause it<br><br>
+      Classic cases: Scott v London & St Katherine Docks Co (barrel fell on pedestrian from warehouse). Mahon v Osborne (sponge left inside surgery patient).<br><br>
+      <strong>Effect:</strong> Doesn't prove negligence conclusively — defendant can rebut by showing how accident happened without negligence.
+    </div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Volenti Non Fit Injuria — Consent Maxim</div>
+    <div class="concept-body">
+      "To one who consents, no harm is done."<br>
+      Consent = complete defence. But consent must be REAL (not forced, not obtained by fraud, not under compulsion).<br><br>
+      Sports: Player consents to ordinary risks of the game — not to deliberate fouls or recklessness.<br>
+      Medical: Patient gives informed consent to surgery — not to surgeon's negligence during surgery.<br>
+      Spectator at sport: Accepts ordinary flying-ball risk — not reckless/intentional throwing at spectators.
+    </div>
+  </div>
+</div>
+
+<!-- CASE LAWS -->
+<div id="t9" class="panel">
+  <div class="section-hd"><div class="section-num">CSL</div><h2>Key Tort Case Laws</h2></div>
+
+  <div class="case-card">
+    <div class="case-name">Donoghue v Stevenson</div>
+    <div class="case-year">1932 — House of Lords (UK)</div>
+    <div class="case-prin">A manufacturer owes duty of care to the ultimate consumer of their product. Mrs Donoghue found a decomposed snail in ginger beer. Established the "neighbour principle" — duty of care owed to those you can reasonably foresee will be affected by your actions.</div>
+    <div class="case-trick">🔑 "Donoghue = DONATE duty of care to the consumer." Foundation of modern tort law.</div>
+  </div>
+
+  <div class="case-card">
+    <div class="case-name">Rylands v Fletcher</div>
+    <div class="case-year">1868 — House of Lords (UK)</div>
+    <div class="case-prin">Person who brings dangerous thing on land and it escapes causing damage = strictly liable regardless of negligence. Non-natural use of land + escape + damage = strict liability. Fletcher's reservoir burst through mine shafts into Rylands' mine.</div>
+    <div class="case-trick">🔑 "RYLANDS = Risky use = Responsibility." No need for negligence — just non-natural use + escape.</div>
+  </div>
+
+  <div class="case-card">
+    <div class="case-name">M.C. Mehta v Union of India</div>
+    <div class="case-year">1987 — Supreme Court of India (Oleum Gas Leak)</div>
+    <div class="case-prin">Absolute liability for enterprises engaged in hazardous/inherently dangerous activities. No defences available — not even Act of God. Damages can be exemplary. Extended Rylands rule for India's industrial context.</div>
+    <div class="case-trick">🔑 "MC Mehta = Maximum Consequence." Absolute = No excuses, no defences.</div>
+  </div>
+
+  <div class="case-card">
+    <div class="case-name">Barnett v Chelsea & Kensington Hospital</div>
+    <div class="case-year">1969 — England</div>
+    <div class="case-prin">Even where a duty of care exists and there is a breach, if the breach did NOT cause the damage, there is no liability. "But for" test of causation. Nurse sent patient away; patient died of arsenic poisoning which would have been fatal even with treatment.</div>
+    <div class="case-trick">🔑 "BARNETT = But-for test Anchors liability." Causation must be established.</div>
+  </div>
+
+  <div class="case-card">
+    <div class="case-name">Lloyd v Grace Smith & Co</div>
+    <div class="case-year">1912 — House of Lords</div>
+    <div class="case-prin">Employer vicariously liable for employee's FRAUD if committed within scope of apparent employment authority. Firm's conveyancing clerk fraudulently induced widow to transfer property. Firm liable — clerk used position given by firm.</div>
+    <div class="case-trick">🔑 "Lloyd = employer LOCKED IN for employee fraud within job scope."</div>
+  </div>
+
+  <div class="case-card">
+    <div class="case-name">Limpus v London General Omnibus Co</div>
+    <div class="case-year">1862 — England</div>
+    <div class="case-prin">Employer liable even when employee does a prohibited act, if it's an unauthorized WAY of doing an authorized act. Bus driver raced other buses against express prohibition. Company liable — driving bus was authorized; manner was unauthorized.</div>
+    <div class="case-trick">🔑 "Limpus = Licensed to drive, unlicensed to race — but still employer's problem."</div>
+  </div>
+
+  <div class="case-card">
+    <div class="case-name">Haynes v Harwood</div>
+    <div class="case-year">1935 — England</div>
+    <div class="case-prin">Volenti non fit injuria does NOT apply to professional rescuers or those who must respond to danger created by defendant. Police constable injured while stopping runaway horses. Defendant (who left horses unattended) liable — plaintiff was discharging duty, not voluntarily assuming risk.</div>
+    <div class="case-trick">🔑 "Haynes = HERO gets compensated. Volenti doesn't cover duty-bound rescuers."</div>
+  </div>
+
+  <div class="case-card">
+    <div class="case-name">Ashby v White</div>
+    <div class="case-year">1703 — England (Leading case on Injuria Sine Damno)</div>
+    <div class="case-prin">Violation of a legal right is actionable even without proof of actual damage. Returning officer wrongfully refused to let Ashby vote. Ashby's candidate won anyway — no actual loss. HELD: Action lies — right to vote = legal right; violation = actionable.</div>
+    <div class="case-trick">🔑 "Ashby = Right violated = Actionable, Always." Classic Injuria Sine Damno case.</div>
+  </div>
+
+  <div class="case-card">
+    <div class="case-name">Gloucester Grammar School Case</div>
+    <div class="case-year">1410 — England (Leading case on Damnum Sine Injuria)</div>
+    <div class="case-prin">Damage without legal wrong is not actionable. A schoolmaster set up a rival school causing original school to lose pupils and income. HELD: No remedy — lawful competition causes no legal injury. "One who suffers damage due to exercise of another's legal right has no remedy."</div>
+    <div class="case-trick">🔑 "Gloucester = Grieve your losses — but no legal remedy for legal competition."</div>
+  </div>
+</div>
+
+<!-- MCQ PRACTICE -->
+<div id="t10" class="panel">
+  <div class="section-hd"><div class="section-num">MCQ</div><h2>Torts MCQ Practice — 30 Questions</h2></div>
+
+  <div class="hb hb-blue">
+    <div class="hb-title">Apply the Principle Strictly — That's All That Matters in LAWCET</div>
+  </div>
+
+  <!-- Q1 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q1.</span> PRINCIPLE: A person who brings onto their land a dangerous thing which is likely to cause mischief if it escapes must keep it at their peril. If it escapes and causes damage, they are strictly liable regardless of negligence.
+    <div class="pbox">PRINCIPLE: Strict liability — non-natural use + escape + damage = liability. No negligence required.</div>
+    FACTS: A petrol station stores large quantities of petrol. Due to an unusual underground seismic crack (not predicted by any geological survey), the petrol seeps underground and poisons the neighbouring farm's water supply. The petrol station owner took all reasonable precautions.</div>
+    <div class="fbox">FACTS: Petrol seeps through unforeseeable seismic crack into neighbour's water. All precautions taken by petrol station.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'c')">A) Petrol station strictly liable — non-natural use + escape + damage regardless of precautions taken</div>
+      <div class="opt" onclick="pick(this,'w')">B) Not liable — all precautions taken; could not foresee seismic crack</div>
+      <div class="opt" onclick="pick(this,'w')">C) Not liable — seismic event = Act of God, complete defence</div>
+      <div class="opt" onclick="pick(this,'w')">D) Liable only if negligence is proved separately</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: A</div>Apply the principle: Strict liability = no negligence required. Storing large quantities of petrol = non-natural use of land. Petrol escaped (seep = escape). Damage occurred (water poisoned). All elements of Rylands v Fletcher met → strictly liable even though all precautions were taken. Note: Whether the seismic crack qualifies as "Act of God" (extraordinary/unforeseeable) would be relevant in a full case, but per the principle given here, the rule is clear — "regardless of negligence."</div>
+  </div>
+
+  <!-- Q2 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q2.</span> PRINCIPLE: An employer is vicariously liable for torts committed by an employee during the course of employment. An employee goes on a "frolic of his own" when he departs substantially from his employment for personal purposes, in which case the employer is not liable.
+    <div class="pbox">PRINCIPLE: Employer liable if in course of employment. Frolic = employer NOT liable.</div>
+    FACTS: Ravi, a delivery driver for FreshMart supermarket, was on a delivery route. Midway, he diverted his route by 25 km to visit his girlfriend, had lunch with her, and on his way back to the delivery route, he negligently drove and injured a pedestrian Suma.</div>
+    <div class="fbox">FACTS: Delivery driver deviated 25 km for personal visit + lunch. Injured pedestrian on way back to route.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) FreshMart liable — Ravi was still ultimately on delivery route</div>
+      <div class="opt" onclick="pick(this,'c')">B) FreshMart NOT liable — Ravi was on a frolic of his own when the accident occurred</div>
+      <div class="opt" onclick="pick(this,'w')">C) FreshMart liable — employer always liable for employee driving accidents</div>
+      <div class="opt" onclick="pick(this,'w')">D) FreshMart liable only for 50% — joint frolic</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: B</div>25 km deviation + personal lunch visit = substantial departure for personal purposes = FROLIC. The principle states employer is not liable during a frolic. Even though Ravi was heading back to the route, the accident occurred DURING the frolic period (he was still 25 km off course on personal business). This distinguishes from a minor deviation (e.g., stopping for a quick coffee while on route = still in course of employment). The key is the substantial departure for personal purposes.</div>
+  </div>
+
+  <!-- Q3 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q3.</span> PRINCIPLE: Negligence consists of a duty of care, breach of that duty, and consequent damage. The breach must be the actual cause of the damage. FACTS: A surgeon negligently leaves a surgical clamp inside a patient after an appendix operation. The patient suffers abdominal pain for 3 months before the clamp is discovered and removed. The patient sues the surgeon.</div>
+    <div class="pbox">PRINCIPLE: DBD — Duty + Breach + Damage (causation required).</div>
+    <div class="fbox">FACTS: Clamp left inside patient → 3 months abdominal pain → surgery to remove it.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) Surgeon not liable — operations carry inherent risks that patients accept</div>
+      <div class="opt" onclick="pick(this,'c')">B) Surgeon liable — all three elements of negligence established</div>
+      <div class="opt" onclick="pick(this,'w')">C) Surgeon not liable — hospital administration should have checked</div>
+      <div class="opt" onclick="pick(this,'w')">D) Surgeon liable only for mental distress, not physical harm</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: B</div>Perfect DBD example: (1) DUTY — surgeon owes duty of care to patient during operation; (2) BREACH — leaving a clamp inside patient falls below any standard of reasonable surgeon (also classic Res Ipsa Loquitur — thing speaks for itself; clamps don't stay inside patients without negligence); (3) DAMAGE — 3 months pain + additional surgery. All three established. Volenti doesn't apply here — patient consented to appendix operation, not to negligent clamping. Surgeon fully liable.</div>
+  </div>
+
+  <!-- Q4 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q4.</span> PRINCIPLE: Where a person voluntarily assumes the risk of harm, they cannot claim damages for injuries resulting from that risk. However, consent to risk is not consent to negligence.
+    <div class="pbox">PRINCIPLE: Volenti non fit injuria = consent to risk = no claim. But consent ≠ consent to negligence.</div>
+    FACTS: Arjun, an experienced skydiver, joins a commercial skydiving company for a jump. The instructor, against protocol, fails to properly check the parachute. The parachute malfunctions during the jump and Arjun is seriously injured. Arjun signed a waiver form saying "I accept all risks of skydiving."</div>
+    <div class="fbox">FACTS: Waiver signed. Instructor fails to check parachute (against protocol). Parachute malfunctions. Injury.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) Company not liable — Arjun signed the waiver accepting all risks</div>
+      <div class="opt" onclick="pick(this,'c')">B) Company liable — Arjun consented to ordinary skydiving risks, not to the company's negligence in not checking the parachute</div>
+      <div class="opt" onclick="pick(this,'w')">C) Arjun has no claim as he was experienced and should have checked himself</div>
+      <div class="opt" onclick="pick(this,'w')">D) Company fully protected by the signed waiver</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: B</div>Critical principle: "Consent to risk ≠ consent to negligence." Arjun consented to the inherent risks of skydiving (equipment failure despite proper checks, unpredictable weather, etc.). He did NOT consent to the company being negligent by failing to check the parachute. The negligent failure to check parachute goes BEYOND the ordinary risks Arjun accepted. Waivers generally cannot exclude liability for negligence in many jurisdictions including India (especially where fundamental safety obligations are involved).</div>
+  </div>
+
+  <!-- Q5 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q5.</span> PRINCIPLE: Defamation consists of publishing a false statement of fact about a person that lowers their reputation. Truth is a complete defence to defamation.
+    <div class="pbox">PRINCIPLE: Defamation = false + published + reputation damaged. Truth = complete defence.</div>
+    FACTS: A newspaper publishes a detailed article correctly reporting that a local politician was convicted of corruption charges 5 years ago and sentenced to prison. The politician served the sentence and was released. The politician sues the newspaper for defamation, claiming the publication damaged his reputation.</div>
+    <div class="fbox">FACTS: Newspaper reports TRUE FACTS about past conviction. Politician's reputation damaged.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) Newspaper liable — publication still damaged the politician's reputation</div>
+      <div class="opt" onclick="pick(this,'w')">B) Newspaper liable — reporting past crimes is unfair after sentence served</div>
+      <div class="opt" onclick="pick(this,'c')">C) Newspaper NOT liable — truth is a complete defence to defamation</div>
+      <div class="opt" onclick="pick(this,'w')">D) Newspaper liable only if politician fully reformed</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: C</div>Apply principle: Defamation requires FALSE statement. Here the report is TRUE. Truth = complete defence. The fact that it harms reputation is irrelevant once truth is established. Defamation law protects reputation from FALSE statements, not from true (though reputation-damaging) reports. Note: In some legal systems there are "spent convictions" protections, but under the principle given here, truth = complete defence. The principle says exactly this — apply it directly.</div>
+  </div>
+
+  <!-- Q6 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q6.</span> Which of the following is a correct example of "Damnum Sine Injuria"?</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) A shopkeeper loses customers when a rival shop opens next door legally</div>
+      <div class="opt" onclick="pick(this,'w')">B) A trespasser walks across your garden causing no physical damage</div>
+      <div class="opt" onclick="pick(this,'w')">C) A voter is wrongfully prevented from voting but their candidate wins</div>
+      <div class="opt" onclick="pick(this,'c')">D) Both A is correct example of Damnum Sine Injuria (no legal injury despite loss)</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: A (Damnum Sine Injuria) — but let's clarify all options</div>A) DAMNUM SINE INJURIA — real economic damage but no legal injury (legal competition is not a legal wrong) → No remedy → CORRECT example of D.S.I.<br>B) INJURIA SINE DAMNO — trespass = legal injury; no physical damage → remedy available → opposite concept<br>C) INJURIA SINE DAMNO — voting right = legal right; its violation = legal injury even without damage → actionable (Ashby v White)<br>D is the correct answer as A is the correct Damnum Sine Injuria example.</div>
+  </div>
+
+  <!-- Q7 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q7.</span> PRINCIPLE: A person causing another to reasonably apprehend immediate physical harm to themselves, even without actual contact, commits an assault. Words alone are generally insufficient for assault.
+    <div class="pbox">PRINCIPLE: Assault = reasonable apprehension of IMMEDIATE physical harm. Words alone usually insufficient.</div>
+    FACTS: During an argument, Vikram points a loaded gun at Priya and says "If you come any closer, I will shoot." Priya is terrified. In a separate incident, Vikram sends Priya an anonymous letter saying "I will kill you when I see you."</div>
+    <div class="fbox">FACTS: Incident 1 — loaded gun pointed, threat spoken. Incident 2 — anonymous threat letter.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'c')">A) Incident 1 = assault; Incident 2 = no assault (words in letter, no immediacy)</div>
+      <div class="opt" onclick="pick(this,'w')">B) Both incidents = assault as both cause fear</div>
+      <div class="opt" onclick="pick(this,'w')">C) Neither = assault as no physical contact occurred</div>
+      <div class="opt" onclick="pick(this,'w')">D) Incident 2 = assault; Incident 1 = battery as gun was physical weapon</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: A</div>Incident 1: Pointing loaded gun + verbal threat = ASSAULT. There IS an overt act (pointing gun) combined with words creating reasonable apprehension of IMMEDIATE harm. Battery hasn't occurred (no contact), but assault has.<br>Incident 2: Anonymous letter = words alone, no immediacy (letter may arrive days after writing; threat is future). Principle says "words alone generally insufficient" AND there's no immediacy. NOT assault. Note: Modern criminal law may treat threatening letters differently, but this is tort law analysis per the given principle.</div>
+  </div>
+
+  <!-- Q8 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q8.</span> PRINCIPLE: Vicarious liability requires that the employee's tort be committed in the course of employment. An employer who expressly prohibits an act is still liable if the employee commits an unauthorized manner of doing an authorized act.
+    <div class="pbox">PRINCIPLE: Unauthorized method of authorized act = still within course of employment.</div>
+    FACTS: SuperBus company expressly prohibits its drivers from racing or competing with other buses. Driver Ramesh, while driving his assigned route (an authorized act), races another bus to reach a bus stop first, loses control, and injures a passenger Anita.</div>
+    <div class="fbox">FACTS: Racing prohibited. Driver races while on authorized route. Passenger injured.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) SuperBus not liable — Ramesh violated express prohibition</div>
+      <div class="opt" onclick="pick(this,'w')">B) SuperBus not liable — racing is not part of driving duties</div>
+      <div class="opt" onclick="pick(this,'c')">C) SuperBus liable — racing was an unauthorized METHOD of doing the authorized act of driving the bus route</div>
+      <div class="opt" onclick="pick(this,'w')">D) Only Ramesh is personally liable</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: C — Classic Limpus v London General Omnibus Co pattern</div>The principle explicitly states: unauthorized manner of authorized act = employer still liable. Ramesh was authorized to DRIVE the bus on the route (authorized act). Racing was the unauthorized MANNER of doing so. Even though expressly prohibited, the prohibition cannot remove liability — it was still within the general scope of driving duties. Compare: if Ramesh had left the bus and gone for a jog and then injured someone = frolic = NOT vicariously liable. Here he was doing his job (driving route) in a prohibited way.</div>
+  </div>
+
+  <!-- Q9 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q9.</span> PRINCIPLE: The doctrine of Res Ipsa Loquitur applies when (i) the accident is of a kind that does not normally occur without negligence, (ii) the thing causing injury was under defendant's sole control, and (iii) the plaintiff did not cause the accident. FACTS: A passenger was seated in a properly stationary train at the platform. Suddenly the train jerked violently without any visible cause, and the passenger fell and broke their arm. No explanation is provided by the railway for the sudden jerk.</div>
+    <div class="pbox">PRINCIPLE: Res Ipsa Loquitur — 3 conditions. When met, inference of negligence arises.</div>
+    <div class="fbox">FACTS: Stationary train jerks suddenly → passenger injured → no explanation given by railway.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) Passenger must prove specific cause of negligence to succeed</div>
+      <div class="opt" onclick="pick(this,'c')">B) Res Ipsa Loquitur applies — railway must explain the cause of jerk or face liability</div>
+      <div class="opt" onclick="pick(this,'w')">C) Railway not liable as no specific negligence is proved</div>
+      <div class="opt" onclick="pick(this,'w')">D) Res Ipsa Loquitur doesn't apply to transport accidents</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: B</div>All three conditions met: (1) Stationary train jerking suddenly is NOT a normal occurrence without some operational failure = negligence type event; (2) Train operation is entirely under railway's control; (3) Passenger was seated stationary = no contribution. Res Ipsa Loquitur applies → burden shifts to railway to explain. If railway cannot provide a satisfactory non-negligent explanation → inference of negligence stands → liable. Classic scenario tested in LAWCET.</div>
+  </div>
+
+  <!-- Q10 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q10.</span> PRINCIPLE: In cases of absolute liability, enterprises engaged in hazardous activities are liable for harm resulting from such activities regardless of any precautions taken, and no exceptions or defences are available.
+    <div class="pbox">PRINCIPLE: Absolute liability = no defences. Indian rule from M.C. Mehta.</div>
+    FACTS: A chemical plant in an industrial zone stores highly toxic chemicals. During an unprecedented Category 5 cyclone (which scientific records show has never hit this region in 200 years), the storage facility is destroyed and toxic chemicals spill into nearby villages, harming hundreds of residents. The company had taken all state-of-the-art safety measures.</div>
+    <div class="fbox">FACTS: Unprecedented cyclone destroys chemical storage. Harm to villages. All precautions taken.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) Company not liable — unprecedented cyclone = Act of God = complete defence</div>
+      <div class="opt" onclick="pick(this,'c')">B) Company absolutely liable — hazardous enterprise has no defences under absolute liability</div>
+      <div class="opt" onclick="pick(this,'w')">C) Company liable only for 50% — cyclone contributed equally</div>
+      <div class="opt" onclick="pick(this,'w')">D) Company not liable as all precautions were taken</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: B</div>Apply the principle exactly: Absolute liability = NO exceptions, NO defences. The principle explicitly says "no exceptions or defences are available." Act of God is a defence under STRICT liability (Rylands v Fletcher) but NOT under ABSOLUTE liability (M.C. Mehta). This is the most critical distinction. Even the unprecedented cyclone, even all precautions taken — NONE of these matter under absolute liability for hazardous enterprises. This is Indian law (M.C. Mehta 1987).</div>
+  </div>
+
+  <!-- Q11 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q11.</span> PRINCIPLE: A publication is defamatory only if it refers to a specific identifiable person. A statement about a class of people generally does not give a cause of action to an individual member of that class.
+    <div class="pbox">PRINCIPLE: Defamatory statement must refer to identifiable plaintiff. Class statements generally not actionable.</div>
+    FACTS: A newspaper publishes: "All doctors in Hyderabad are corrupt and take illegal bribes from pharmaceutical companies." Dr. Sharma, a physician in Hyderabad, sues claiming his reputation was damaged.</div>
+    <div class="fbox">FACTS: Statement about ALL doctors in Hyderabad. Dr. Sharma sues as member of the class.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) Dr. Sharma can sue — he is a doctor in Hyderabad, clearly part of the referred group</div>
+      <div class="opt" onclick="pick(this,'c')">B) Dr. Sharma cannot sue — class statement not actionable unless plaintiff individually identifiable</div>
+      <div class="opt" onclick="pick(this,'w')">C) All Hyderabad doctors can sue collectively as a class action</div>
+      <div class="opt" onclick="pick(this,'w')">D) Dr. Sharma can sue only if he can prove he personally lost patients</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: B</div>Principle says class statements generally not actionable individually. "All doctors in Hyderabad" is a very large class — no specific individual is identifiable from the statement. Dr. Sharma is not singled out. Compare: "All three doctors of ABC Clinic are corrupt" — small enough class that each can sue. "All doctors in India" — far too large, no individual action. The class must be so small that any reader would understand each member is being referred to. Hyderabad likely has thousands of doctors = class too large for individual action.</div>
+  </div>
+
+  <!-- Q12 -->
+  <div class="mcq-block">
+    <div class="mcq-q"><span class="qn">Q12.</span> PRINCIPLE: A person whose negligence causes another person to suffer purely economic loss without any physical injury or property damage owes no duty of care in negligence.
+    <div class="pbox">PRINCIPLE: No duty of care for pure economic loss (without physical injury/property damage).</div>
+    FACTS: An architect negligently certifies that a building is structurally sound. A buyer purchases the building relying on this certificate. Later, the building is found to have serious structural defects. The buyer had to spend ₹30 lakhs on repairs. No physical injury occurred; the defect was in the building itself.</div>
+    <div class="fbox">FACTS: Negligent architect certificate → buyer pays ₹30L in repairs → no physical injury.</div>
+    <div class="mcq-opts">
+      <div class="opt" onclick="pick(this,'w')">A) Architect liable — pure economic loss is still a loss</div>
+      <div class="opt" onclick="pick(this,'c')">B) Architect not liable — principle excludes duty of care for pure economic loss without physical injury</div>
+      <div class="opt" onclick="pick(this,'w')">C) Architect liable only for 50% of repair cost</div>
+      <div class="opt" onclick="pick(this,'w')">D) Buyer should have conducted own survey — contributory negligence bars claim</div>
+    </div>
+    <button class="reveal-btn" onclick="tog(this)">Reveal Answer</button>
+    <div class="ans-box"><div class="ans-label">✅ Answer: B</div>Apply the principle strictly: "No duty of care for pure economic loss without physical injury or property damage." The buyer suffered only economic loss (repair costs) — the defect is in the building itself (not damage to other property; not personal injury). This is a "pure economic loss" situation. Per the principle, no duty of care exists for this type of loss. NOTE: In real Indian law, there might be contract law claims (if certificate was part of contract) or specific statutory claims, but the tort of negligence question here is governed by the principle given — apply it directly.</div>
+  </div>
+
+  <div class="hb hb-green" style="margin-top:16px">
+    <div class="hb-title">✅ Torts Practice Complete</div>
+    12 detailed MCQs covering negligence, vicarious liability, strict/absolute liability, defamation, assault, and key defences. For more practice, continue to Module 3 (Contract Law) which follows similar principle-application patterns.
+  </div>
+</div><!-- end MCQ panel -->
+
+</div><!-- end container -->
+<footer>
+  <strong style="color:var(--blue)">TG LAWCET 2026 — Module 2: Law of Torts</strong><br>
+  <span style="margin-top:5px;display:block">← Module 1: Constitution | Module 3: Contract Law →</span>
+</footer>
+
+<script>
+function show(id,btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function pick(opt,type){
+  const block=opt.closest('.mcq-block');
+  if(block.dataset.done) return;
+  block.dataset.done='1';
+  block.querySelectorAll('.opt').forEach(o=>{
+    if(o===opt) o.classList.add(type==='c'?'correct':'sel-wrong');
+    else if(o.getAttribute('onclick').includes("'c'")) o.classList.add('correct');
+    else o.classList.add('wrong');
+  });
+}
+function tog(btn){
+  const ans=btn.nextElementSibling;
+  ans.classList.toggle('show');
+  btn.textContent=ans.classList.contains('show')?'Hide Explanation':'Reveal Answer';
+}
+</script>
+</body>
+</html>

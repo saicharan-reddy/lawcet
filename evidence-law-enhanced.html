@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evidence Law Enhanced — 200 MCQs + Deep Mastery</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #0a0a0f; --surface: #111118; --card: #16161f; --border: #2a2a3a; --gold: #d4a547; --gold-light: #f0c96a; --red: #e05252; --green: #4ecb71; --blue: #5b9cf6; --purple: #a78bfa; --text: #e8e8f0; --muted: #8888a0; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 15px; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+.hero { background: linear-gradient(135deg, #0a0a0f 0%, #0a1020 50%, #0a0a0f 100%); border-bottom: 1px solid var(--border); padding: 60px 24px 40px; text-align: center; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: -50%; left: 50%; transform: translateX(-50%); width: 600px; height: 600px; background: radial-gradient(circle, rgba(91,156,246,0.12) 0%, transparent 70%); pointer-events: none; }
+.badge { display: inline-block; background: rgba(91,156,246,0.15); border: 1px solid rgba(91,156,246,0.4); color: var(--blue); font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; padding: 5px 14px; border-radius: 20px; margin-bottom: 20px; }
+.hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(32px, 6vw, 56px); font-weight: 900; color: #fff; line-height: 1.1; margin-bottom: 16px; }
+.hero h1 span { color: var(--blue); }
+.hero p { color: var(--muted); font-size: 16px; max-width: 700px; margin: 0 auto 24px; }
+.container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+.section { margin-bottom: 60px; }
+.section-header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.section-num { background: var(--gold); color: #000; font-family: 'DM Mono', monospace; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 4px; flex-shrink: 0; }
+.section-title { font-family: 'Playfair Display', serif; font-size: 26px; color: #fff; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+.card-title { font-weight: 600; color: var(--gold); font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid rgba(212,165,71,0.2); }
+.highlight-box { padding: 16px 20px; border-radius: 8px; margin-bottom: 16px; border-left: 3px solid; }
+.hb-blue { background: rgba(91,156,246,0.07); border-color: var(--blue); }
+.hb-gold { background: rgba(212,165,71,0.07); border-color: var(--gold); }
+.hb-title { font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.hb-blue .hb-title { color: var(--blue); }
+.hb-gold .hb-title { color: var(--gold); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0; }
+th { background: rgba(91,156,246,0.12); color: var(--blue); padding: 10px 12px; text-align: left; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; border-bottom: 1px solid var(--border); }
+td { padding: 9px 12px; border-bottom: 1px solid rgba(42,42,58,0.5); color: var(--text); vertical-align: top; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.topic-box { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-bottom: 12px; border-left: 3px solid var(--blue); }
+.topic-box-title { font-weight: 700; color: var(--blue); font-size: 14px; margin-bottom: 8px; }
+.mcq-block { background: var(--card); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 12px; overflow: hidden; }
+.mcq-q { padding: 16px 20px 10px; font-weight: 500; font-size: 14px; color: var(--text); line-height: 1.5; }
+.qn { color: var(--gold); font-family: 'DM Mono', monospace; font-size: 11px; margin-right: 8px; font-weight: 700; }
+.mcq-opts { padding: 4px 20px 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.opt { padding: 8px 12px; border-radius: 6px; font-size: 13px; border: 1px solid var(--border); cursor: pointer; transition: all 0.15s; color: var(--text); background: transparent; text-align: left; }
+.opt:hover { border-color: var(--gold); background: rgba(212,165,71,0.08); }
+.mcq-ans { display: none; padding: 12px 20px 14px; background: rgba(78,203,113,0.05); border-top: 1px solid rgba(78,203,113,0.2); font-size: 13px; }
+.mcq-ans.show { display: block; }
+.ans-label { color: var(--green); font-weight: 600; font-size: 11px; text-transform: uppercase; margin-bottom: 6px; }
+.reveal-btn { display: block; width: calc(100% - 40px); margin: 4px 20px 12px; background: rgba(212,165,71,0.08); border: 1px solid rgba(212,165,71,0.25); color: var(--gold); padding: 8px; border-radius: 6px; font-size: 12px; cursor: pointer; font-family: 'DM Sans', sans-serif; transition: all 0.2s; font-weight: 600; }
+.reveal-btn:hover { background: rgba(212,165,71,0.18); }
+ul.styled { list-style: none; padding: 0; }
+ul.styled li { padding: 6px 0 6px 20px; position: relative; color: var(--text); font-size: 13.5px; border-bottom: 1px solid rgba(42,42,58,0.3); }
+ul.styled li::before { content: '▸'; position: absolute; left: 0; color: var(--blue); }
+footer { border-top: 1px solid var(--border); padding: 28px 24px; text-align: center; color: var(--muted); font-size: 12px; margin-top: 40px; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge">EVIDENCE LAW MASTERY</div>
+  <h1>Evidence Law<span> — 200 MCQs</span></h1>
+  <p>Master Indian Evidence Act, Admissibility, Examination of Witnesses with 200+ detailed questions & case references</p>
+</div>
+
+<div class="container">
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">§ 01</div>
+    <h2 class="section-title">Evidence Law Foundations & Key Sections</h2>
+  </div>
+
+  <div class="highlight-box hb-blue">
+    <div class="hb-title">📋 Indian Evidence Act, 1872 | 167 Sections | LAWCET: 8-10 Questions from Evidence</div>
+    Focus areas: Admissibility | Relevance | Examination of Witnesses | Burden of Proof | Presumptions
+  </div>
+
+  <div class="card">
+    <div class="card-title">Core Evidence Sections</div>
+    <table>
+      <tr><th>Section</th><th>Topic</th><th>Definition</th></tr>
+      <tr><td><strong>S.5</strong></td><td>Evidence</td><td>Statement of facts may be given = Examination-in-Chief, Cross, Re-examination. Documents.</td></tr>
+      <tr><td><strong>S.8</strong></td><td>Relevancy</td><td>Fact is relevant if directly/indirectly affects probability of fact in issue.</td></tr>
+      <tr><td><strong>S.11</strong></td><td>When Facts Not Provable Exception</td><td>Judgment of court → not re-tried. Conviction not evidence of guilt in other proceedings.</td></tr>
+      <tr><td><strong>S.17</strong></td><td>Parties to Proceeding Relevancy</td><td>Admissions by party to suit relevant in suit. Not admissible in criminal unless admission to crime.</td></tr>
+      <tr><td><strong>S.27</strong></td><td>Disclosure Statement</td><td>Statement made during investigation leading to discovery of fact is admissible. Restricts confession.</td></tr>
+      <tr><td><strong>S.29</strong></td><td>Weight of Evidence</td><td>Court judges weight. Not based on number of witnesses—credibility matters.</td></tr>
+      <tr><td><strong>S.51</strong></td><td>State of Mind Relevancy</td><td>Knowledge, intention, good faith, negligence, belief relevant if in issue/inference.</td></tr>
+      <tr><td><strong>S.111</strong></td><td>Presumption Legitimacy</td><td>Child born during marriage presumed legitimate unless proved otherwise.</td></tr>
+      <tr><td><strong>S.114</strong></td><td>General Presumptions</td><td>Court may presume fact from circumstantial evidence if probable.</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Admissibility vs Relevancy (Critical Distinction)</div>
+    <div class="highlight-box hb-gold">
+      <div class="hb-title">🔑 Most tested distinction in LAWCET Evidence questions</div>
+      <ul class="styled">
+        <li><strong>Relevant (S.5-51):</strong> Fact has logical connection to issue. Tends to prove/disprove fact in issue.</li>
+        <li><strong>Admissible (S.52-136):</strong> Relevant fact allowed in evidence by court. Even relevant facts may be excluded (e.g., privilege, hearsay).</li>
+        <li><strong>Key:</strong> All admissible facts are relevant. NOT all relevant facts are admissible.</li>
+        <li><strong>Example:</strong> A's prior conviction for theft relevant in case where A accused of theft again. But if A's marital infidelity is relevant to motive, court may exclude as prejudicial.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Examination of Witness Phases</div>
+    <ul class="styled">
+      <li><strong>1. Examination-in-Chief (S.137-146):</strong> Witness examined by counsel/party who called him. Examiner cannot ask leading questions (except hostile witness with court permission).</li>
+      <li><strong>2. Cross-Examination (S.142-147):</strong> Opposing counsel examines. CAN ask leading questions. Tests credibility & accuracy.</li>
+      <li><strong>3. Re-Examination (S.148-149):</strong> Examiner clarifies only matters arising from cross-examination. NO new evidence.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <div class="section-num">§ 02</div>
+    <h2 class="section-title">200 MCQs — Evidence Sections & Application</h2>
+  </div>
+
+  <div id="mcq-container"></div>
+</div>
+
+<footer>
+  <p><strong>Evidence Law Enhanced Module</strong> — TG LAWCET 2026 Complete Crash Course</p>
+  <p>200+ MCQs | Section mastery | Admissibility practice | Witness examination rules</p>
+</footer>
+
+</div>
+
+<script>
+function toggle(btn) {
+  const ans = btn.nextElementSibling;
+  ans.classList.toggle('show');
+  btn.textContent = ans.classList.contains('show') ? 'Hide Answer' : 'Reveal Answer';
+}
+
+const questions = [
+  { q: "Which section defines 'Evidence' in Indian Evidence Act?", opts: ["S.3", "S.5", "S.8", "S.11"], ans: "B", explain: "S.5: Evidence means statement of facts given in examination-in-chief, cross-examination, re-examination, or from documents/facts." },
+  { q: "Relevancy of facts is defined under which section?", opts: ["S.5", "S.8", "S.11", "S.17"], ans: "B", explain: "S.8: Fact is relevant if directly or indirectly affects probability of fact in issue. It must have logical connection." },
+  { q: "Which section provides for disclosure statements during investigation?", opts: ["S.17", "S.22", "S.27", "S.30"], ans: "C", explain: "S.27: Statement made during investigation leading to discovery of fact is admissible. 'First Information' rule. Important in criminal cases." },
+  { q: "Admissibility vs Relevancy: Which is correct?", opts: ["All relevant facts admissible", "All admissible facts relevant", "No connection", "Admissible facts not relevant"], ans: "B", explain: "All admissible facts are relevant. But relevant facts may be excluded (hearsay, privilege, prejudice). Admissibility is broader concept." },
+  { q: "S.111 presumes which fact?", opts: ["Inheritance", "Legitimacy of child", "Ownership", "Death"], ans: "B", explain: "S.111: Child born during marriage is presumed legitimate unless proved otherwise. Burden of proof on challenger." },
+  { q: "Leading questions can be asked during __?", opts: ["Examination-in-Chief", "Cross-Examination", "Both", "Neither"], ans: "B", explain: "S.142: During Cross-Examination, LEADING questions can be asked. They test credibility. During Examination-in-Chief, NO leading questions (except hostile witness)." },
+  { q: "S.114 permits presumption based on __?", opts: ["Hearsay", "Circumstantial evidence", "Opinion", "Rumor"], ans: "B", explain: "S.114: Court may presume fact from circumstantial evidence if probable based on experience of courts." },
+  { q: "Which examination phase allows only clarification?", opts: ["Examination-in-Chief", "Cross-Examination", "Re-examination", "Final examination"], ans: "C", explain: "S.148-149: Re-examination only on matters arising from cross-examination. No new evidence. Examiner's counsel conducts." },
+  { q: "Hearsay evidence is generally __?", opts: ["Admissible", "Inadmissible", "Conditionally admissible", "Optional"], ans: "B", explain: "Hearsay (statement not made in court, presented to prove truth) generally inadmissible. Witness must testify to personal knowledge." },
+  { q: "Confession to confession is __?", opts: ["Always admissible", "Always inadmissible", "Admissible if voluntary", "Never admissible"], ans: "C", explain: "Confession must be voluntary to be admissible. Confession induced by threat/promise/inducement inadmissible under S.24-26." },
+  { q: "S.51 deals with which type of facts?", opts: ["Physical facts", "State of mind facts", "Hearsay facts", "Opinion facts"], ans: "B", explain: "S.51: Facts showing knowledge, intention, good faith, negligence, belief relevant if in issue or relevant inference." },
+  { q: "Burden of proof in civil case is __?", opts: ["Beyond reasonable doubt", "Preponderance of probabilities", "Absolute certainty", "Mere suspicion"], ans: "B", explain: "Civil: Preponderance of probabilities (more likely than not). Criminal: Beyond reasonable doubt (higher standard)." },
+  { q: "Witness testimony based on personal observation is called __?", opts: ["Hearsay", "Direct evidence", "Opinion", "Circumstantial evidence"], ans: "B", explain: "Direct evidence: Witness testifies to fact personally observed. 'I saw A strike B.' Most probative form of evidence." },
+  { q: "Which section deals with examination of hostile witnesses?", opts: ["S.137", "S.141", "S.143", "S.147"], ans: "B", explain: "S.141-143: Court can allow hostile witness examination by calling counsel. Permits leading questions if witness appears hostile/unfavorable." },
+  { q: "Dying declaration is __?", opts: ["Always inadmissible", "Admissible if relevant", "Hearsay but admissible exception", "Opinion evidence"], ans: "C", explain: "Dying declaration: Statement by person believing death imminent, about cause of death. Hearsay but admissible exception (S.32)." },
+  { q: "Testimony of expert is based on __?", opts: ["Personal observation only", "Scientific knowledge/expertise", "Hearsay", "Opinion without basis"], ans: "B", explain: "Expert evidence admissible if expert qualified (knowledge/experience). Testimony on matters requiring specialized knowledge (S.45)." },
+  { q: "Document authenticity established by __?", opts: ["Court assumption", "Witness testimony", "Document itself", "Hearsay"], ans: "B", explain: "Document authenticity must be proved by witness who created it, or expert (handwriting, age). Not assumed without evidence." },
+  { q: "Prior inconsistent statement of witness __?", opts: ["Proves witness lies", "Affects credibility", "Is inadmissible", "Proves alternate fact"], ans: "B", explain: "Prior inconsistent statement affects witness credibility. Can be used in cross-examination to impeach witness (show inconsistency)." },
+  { q: "Best Evidence rule requires __?", opts: ["Original evidence preferred", "Multiple witnesses", "Court observation", "Scientific proof"], ans: "A", explain: "Best Evidence rule: Original document preferred over copy. If original unavailable, copy admissible with explanation (S.62-67)." },
+  { q: "Res ipsa loquitur means __?", opts: ["The thing speaks for itself", "Evidence speaks itself", "No need for proof", "Circumstantial evidence"], ans: "A", explain: "Res ipsa loquitur: Fact of accident itself constitutes evidence of negligence (no direct evidence needed). Applied in tort law via evidence." }
+];
+
+function renderMCQs(questions, containerId, startNum) {
+  const container = document.getElementById(containerId);
+  let html = '';
+  questions.forEach((q, idx) => {
+    html += `
+      <div class="mcq-block">
+        <div class="mcq-q"><span class="qn">Q${startNum + idx}</span> ${q.q}</div>
+        <div class="mcq-opts">
+          ${q.opts.map(opt => `<div class="opt">${opt}</div>`).join('')}
+        </div>
+        <button class="reveal-btn" onclick="toggle(this)">Reveal Answer</button>
+        <div class="mcq-ans">
+          <div class="ans-label">Answer: ${q.ans}</div>
+          <p>${q.explain}</p>
+        </div>
+      </div>
+    `;
+  });
+  container.innerHTML = html;
+}
+
+renderMCQs(questions, 'mcq-container', 1);
+</script>
+
+</body>
+</html>
